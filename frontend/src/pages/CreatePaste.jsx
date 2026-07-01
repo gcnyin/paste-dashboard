@@ -51,7 +51,7 @@ export default function CreatePaste() {
   const onBlur = (e) => { e.target.style.background = '#fafafa'; e.target.style.borderColor = '#ebebeb' }
 
   return (
-    <div className="max-w-3xl mx-auto">
+    <div>
       <h1 className="text-xl font-bold tracking-tight mb-6" style={{ letterSpacing: '-0.5px' }}>Create New Paste</h1>
 
       <form onSubmit={handleSubmit} className="space-y-5">
