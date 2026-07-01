@@ -129,6 +129,15 @@ func handleListPastes(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
+	// Truncate body for list view
+	const maxBodyLen = 200
+	for i := range result.Pastes {
+		body := result.Pastes[i].Body
+		if len(body) > maxBodyLen {
+			result.Pastes[i].Body = body[:maxBodyLen] + "…"
+		}
+	}
+
 	writeJSON(w, 200, result)
 }
 

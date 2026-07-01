@@ -1,5 +1,6 @@
 # Go
 backend/paste-dashboard
+backend/paste-dashboard-backend
 *.exe
 
 # SQLite database
