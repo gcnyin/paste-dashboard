@@ -239,15 +239,16 @@ func main() {
 		})
 	}
 
-	// Determine port from environment variable PORT, defaulting to 5000
+	// Determine port from environment variable PORT, defaulting to 6001
 	port := os.Getenv("PORT")
 	if port == "" {
-		port = "5000"
+		port = "6001"
 	}
 	addr := ":" + port
 
 	// Print listening addresses
 	log.Printf("Paste Dashboard listening on port %s", port)
+	log.Printf("  http://localhost:%s", port)
 	if host, _, _ := net.SplitHostPort(addr); host == "" || host == "0.0.0.0" {
 		// Binding to 0.0.0.0 — show all network interfaces
 		if ips := getLocalIPs(); len(ips) > 0 {

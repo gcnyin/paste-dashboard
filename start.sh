@@ -16,7 +16,7 @@ npm run build --silent
 echo "  Frontend built to frontend/dist/"
 
 # Step 2: Build and start Go backend
-echo "[2/2] Starting server on http://localhost:5000 ..."
+echo "[2/2] Starting server on http://localhost:6001 ..."
 cd "$SCRIPT_DIR/backend"
 go build -o paste-dashboard .
 exec ./paste-dashboard
